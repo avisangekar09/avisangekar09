@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Avinash</h1>
 <h3 align="center">A passionate Coder from India</h3>
 
-- 🌱 I’m currently learning **DSA and Web Developement**
+- 🌱 I’m Software Engineer at LTM Limited
 
 - 📫 How to reach me **avisangekar09@gmail.com**
 
