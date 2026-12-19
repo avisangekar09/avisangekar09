@@ -98,21 +98,27 @@
 ---
 
 ## 🧠 Coding Profiles
+ 
 
 <p align="center">
-  <a href="https://leetcode.com/u/avisangekar/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+  <a href="https://leetcode.com/u/avisangekar/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=282828" alt="LeetCode"/>
   </a>
-  <a href="https://www.hackerrank.com/profile/avisangekar09">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank">
+  &nbsp;
+  <a href="https://www.hackerrank.com/profile/avisangekar09" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1B1B1B" alt="HackerRank"/>
   </a>
-  <a href="https://www.codechef.com/users/avisangekar09">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef">
+  &nbsp;
+  <a href="https://www.codechef.com/users/avisangekar09" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-8B6F47?style=for-the-badge&logo=codechef&logoColor=white&labelColor=282828" alt="CodeChef"/>
   </a>
-  <a href="https://www.geeksforgeeks.org/user/avisangekar09/">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksForGeeks">
+  &nbsp;
+  <a href="https://www.geeksforgeeks.org/user/avisangekar09/" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=1B1B1B" alt="GeeksForGeeks"/>
   </a>
 </p>
+
+
 
 ---
 
